@@ -58,8 +58,3 @@ This project demonstrates a complete machine learning workflow including data ex
 
 * The Logistic Regression model achieved high accuracy in classifying all three Iris species.
 * Visualizations confirmed clear separation among the classes based on petal and sepal features.
-
-## Future Enhancements
-
-* Compare performance with models such as KNN, SVM, and Random Forest.
-* Deploy the model using Streamlit or Flask for real-time predictions.
